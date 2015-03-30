@@ -3,7 +3,7 @@
 * [Progress Reports](https://github.com/docker/swarm/wiki/Progress-Reports)
 * [Project Pages](https://github.com/docker/swarm/wiki)
   * [0.2.0 Milestone](https://github.com/docker/swarm/wiki/0.2.0-Milestone-Project-Page)
-  * [1.0.0 Milestone](https://github.com/docker/swarm/wiki/1.0.0-Milestone-Project-Page)
+  * [0.3.0 Milestone](https://github.com/docker/swarm/wiki/0.3.0-Milestone-Project-Page)
 
 #### Process
 * [Open Source Planning Process](https://github.com/docker/swarm/wiki/Open-Source-Planning-Process)
