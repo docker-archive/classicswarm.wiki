@@ -6,7 +6,7 @@ Project Pages define the goals of each Milestone and identify current progress.
 
 | Project Page | Target Date  | Current Sprint |  Platform Version |
 |--------------|-------------|----------------|----------------|
-| [Swarm 1.1.0](https://github.com/docker/swarm/wiki/1.1.0-Milestone-Project-Page) | 02/04/16 | |  Docker 1.10.0 |
+| [Swarm 1.1.0](https://github.com/docker/swarm/wiki/1.1.0-Milestone-Project-Page) | 02/04/2016 | |  Docker 1.10.0 |
 | [Swarm 1.0.0](https://github.com/docker/swarm/wiki/1.0.0-Milestone-Project-Page) | 10/29/2015 | |  Docker 1.9.0 |
 | [Swarm 0.4.0](https://github.com/docker/swarm/wiki/0.4.0-Milestone-Project-Page) | 08/11/2015 | |  Docker 1.8.0 |
 | [Swarm 0.3.0](https://github.com/docker/swarm/wiki/0.3.0-Milestone-Project-Page) | 06/18/2015 | |  Docker 1.7.0 |
