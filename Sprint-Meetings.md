@@ -29,4 +29,4 @@ Meetings center around [Project Pages](https://github.com/docker/swarm/wiki), an
   * Update as needed
   * Ensure that there is a GitHub Issue to represent each major goal
 2. Review Progress
-  * Progress is tracked using the [Swarm Waffle Board](https://waffle.io/docker/swarm), filtered by Milestone.
+  * Progress is tracked using the issues & pull requests, filtered by Milestone.
