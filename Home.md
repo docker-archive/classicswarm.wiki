@@ -14,4 +14,3 @@ Project Pages define the goals of each Milestone and identify current progress.
 | [Swarm 0.3.0](https://github.com/docker/swarm/wiki/0.3.0-Milestone-Project-Page) | 06/18/2015 | |  Docker 1.7.0 |
 | [Swarm 0.2.0](https://github.com/docker/swarm/wiki/0.2.0-Milestone-Project-Page)|  04/16/2015 | |  Docker 1.6.0 |
 
-We use GitHub milestones to track issues and PRs for each release. You can see a list of milestones and related issues here: https://github.com/docker/swarm/milestones. Depending on urgency, importance, or demand for a feature/issue fix, we might move issues and PRs between milestones.
