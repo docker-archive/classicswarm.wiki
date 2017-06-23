@@ -7,7 +7,3 @@
   * [Swarm 0.4.0](https://github.com/docker/swarm/wiki/0.4.0-Milestone-Project-Page)
   * [Swarm 0.3.0](https://github.com/docker/swarm/wiki/0.3.0-Milestone-Project-Page)
   * [Swarm 0.2.0](https://github.com/docker/swarm/wiki/0.2.0-Milestone-Project-Page)
-
-#### Process
-* [Open Source Planning Process](https://github.com/docker/swarm/wiki/Open-Source-Planning-Process)
-* [Sprint Meetings](https://github.com/docker/swarm/wiki/Sprint-Meetings)
